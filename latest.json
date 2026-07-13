@@ -1,0 +1,31 @@
+{
+  "version": "1.5.2",
+  "notes": "Initial Sidimad-Checker-V3 release",
+  "pub_date": "2026-07-14T00:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Sidimad-tv/Sidimad-Checker-V3/releases/download/v1.5.2/Sidimad-Checker-V3_1.5.2_win_x64_portable.zip",
+      "signature": ""
+    },
+    "windows-aarch64": {
+      "url": "https://github.com/Sidimad-tv/Sidimad-Checker-V3/releases/download/v1.5.2/Sidimad-Checker-V3_1.5.2_win_arm_portable.zip",
+      "signature": ""
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/Sidimad-tv/Sidimad-Checker-V3/releases/download/v1.5.2/Sidimad-Checker-V3_1.5.2_mac_x64.dmg",
+      "signature": ""
+    },
+    "darwin-aarch64": {
+      "url": "https://github.com/Sidimad-tv/Sidimad-Checker-V3/releases/download/v1.5.2/Sidimad-Checker-V3_1.5.2_mac_arm.dmg",
+      "signature": ""
+    },
+    "linux-x86_64": {
+      "url": "https://github.com/Sidimad-tv/Sidimad-Checker-V3/releases/download/v1.5.2/Sidimad-Checker-V3_1.5.2_lin_x64.AppImage",
+      "signature": ""
+    },
+    "linux-aarch64": {
+      "url": "https://github.com/Sidimad-tv/Sidimad-Checker-V3/releases/download/v1.5.2/Sidimad-Checker-V3_1.5.2_lin_arm.AppImage",
+      "signature": ""
+    }
+  }
+}
